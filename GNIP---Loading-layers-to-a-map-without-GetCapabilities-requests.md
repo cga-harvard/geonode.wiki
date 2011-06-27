@@ -40,7 +40,8 @@ These fields can be populated with calls to GeoServer’s REST API via gsconfig.
 
 
 ### Retrieve all necessary data from the Layer model
-GeoNode currently uses a MapLayer.layer_config function for layers that are already saved as part of a map.  This function should be modified to retrieve additional fields from the Layer model: 
+GeoNode currently uses a MapLayer.layer_config function for layers that are already saved as part of a map.  This function should be modified to retrieve additional fields from the Layer model:
+ 
     gnLayer = Layer.objects.filter(typename=self.name)
     if gnLayer.count() == 1:
        if gnLayer[0].srs: cfg['srs'] = gnLayer[0].srs
