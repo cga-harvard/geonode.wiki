@@ -79,7 +79,7 @@ In WorldMap, a new gxp javascript object type was created, ‘GeoNodeSource’, 
 Tim Schaub has been working on an alternative approach, using a ‘Lazy Load’ function that will check to see if all required layer information is already present, and only retrieve the GetCapabilities document if there is anything missing.   This lazy load capability could be used for remote WMS layers in addition to local GeoNode layers, and should probably replace/supercede the GeoNodeSource object.
 
 ### Adding GeoNode layers to a map
-Currently, GeoNode uses GeoExt’s WMSCapabilitiesStore, which requires a GetCapabilities request, to display a list of available layers to add to a map.  This could be replaced with the existing data search interface, which queries Geonetwork for available layers and allows filtering by map extent and keywords: 
+Currently, GeoNode uses GeoExt’s WMSGetCapabilitiesStore, which requires a GetCapabilities request, to display a list of available layers to add to a map.  This could be replaced with the existing data search interface, which queries Geonetwork for available layers and allows filtering by map extent and keywords: 
 
 ![Layer Search](http://i.imgur.com/Q17DA.png)
  
