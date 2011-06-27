@@ -21,10 +21,10 @@ Relying on WMS GetCapabilities to add or load layers in a map causes performance
 ### Store all required information in GeoNode’s Layer model
 Much of the information required for displaying layers on a map is already stored in GeoNode’s Layer model.  The following additional fields should be added to the model:
 
-srs = models.CharField(_('SRS'), max_length=24, blank=True, null=True, default="EPSG:4326")
+    srs = models.CharField(_('SRS'), max_length=24, blank=True, null=True, default="EPSG:4326")
 
-bbox  = models.TextField(_('bbox'), blank=True, null=True)
-llbbox = models.TextField(_('llbbox'), blank=True, null=True)
+    bbox  = models.TextField(_('bbox'), blank=True, null=True)
+    llbbox = models.TextField(_('llbbox'), blank=True, null=True)
 
 Alternatively, the pre-existing ‘geographic_bounding_box’ field could be used instead of ‘srs’ and ‘llbox’, though in that case it should probably be removed from the layer’s edit form in GeoNode.
 
