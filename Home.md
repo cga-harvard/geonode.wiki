@@ -1,3 +1,2 @@
-Welcome to the GeoNode Wiki.
+Welcome to the WorldMap Wiki.
 
-Proposal: [[GeoNode Process]]
