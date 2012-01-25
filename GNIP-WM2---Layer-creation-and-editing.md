@@ -26,5 +26,5 @@ Many potential users may want to add data to a map but don't have (or know anyth
 
 * Add code to GeoExplorer to check user edit permissions for selected layers in the layer tree and enable/display the Create/Edit feature tools based on results.
 
-* Use a WFSTransactionListener in GeoServer to update layer boundaries whenever a feature is edited
+* Use a WFSTransactionListener in GeoServer to update layer bounding boxes whenever a feature is edited
 
