@@ -12,6 +12,8 @@ TBD.
 ## State
 Partially implemented in WorldMap - ArcGIS layers can be displayed but the Identify tool does not return any attribute information for them.
 
+Pull request at https://github.com/opengeo/gxp/pull/83
+
 
 ## Motivation
 Some WorldMap users requested this feature; it is another potential source of data which users can display on their maps.
