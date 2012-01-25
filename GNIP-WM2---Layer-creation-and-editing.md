@@ -18,7 +18,7 @@ Many potential users may want to add data to a map but don't have (or know anyth
 
 ## Proposal
 
-* Create a new layer creation form (somewhat similar to layer upload form). Use modified version of MapStory layer creation code (for annotation) to create the layer based on the form parameters.
+* Create a new layer creation form (somewhat similar to layer upload form). Use modified version of MapStory layer creation code (for annotation) to create the layer based on the form parameters.  Screenshot: [[http://i.imgur.com/i4usH.png]]
 
 * Use a predefined template for layer attributes (name, description, numeric_field_1, string_field_1, etc).  Or allow users to define their own attributes.
 
