@@ -1,7 +1,7 @@
 # GNIP WM2 – Create new vector layers and add/edit/delete layer features
 
 ## Overview
-Users will have the option of creating a new vector layer from scratch, and add/editing/deleting features for that layer when it has been added to a map.  Users will also be able to edit features on any existing layer that they have edit permissions for.
+Users will have the option of creating a new vector layer from scratch, and add/edit/delete features for that layer when it has been added to a map.  Users will also be able to edit features on any existing layer that they have edit permissions for.
 
 ## Proposed by
 Matt Bertrand
