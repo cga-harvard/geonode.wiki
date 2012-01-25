@@ -1,4 +1,4 @@
-# GNIP – Load GeoNode layers onto a map without GetCapabilities requests
+# GNIP WM1 – Load GeoNode layers onto a map without GetCapabilities requests
 
 ## Overview
 When loading layers on a map, GeoNode should store/retrieve all necessary information in its own Layer model rather than query GeoServer’s WMS GetCapabilities document. When adding GeoNode layers to a map, use Geonetwork’s data search functionality rather than GeoExt’s WMSGetCapabilitiesStore to list available layers.
