@@ -10,7 +10,7 @@ Matt Bertrand
 TBD.
 
 ## State
-Implemented in WorldMap but could use some refinement; geonode integration branch is at [[https://github.com/cga-harvard/cga-worldmap/tree/editor]]
+Implemented in WorldMap but could use some refinement; geonode integration branch is at [[https://github.com/cga-harvard/cga-worldmap/tree/gneditor]]
 
 
 ## Motivation
