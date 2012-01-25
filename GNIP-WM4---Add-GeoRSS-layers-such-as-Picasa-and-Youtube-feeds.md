@@ -11,7 +11,9 @@ TBD.
 
 ## State
 Rudimentary implementation in WorldMap; needs to be refactored to act more like standard GeoNode map layers.
+
 [[https://github.com/cga-harvard/geonode-client/blob/master/app/static/script/app/GeoExplorer/PicasaFeedOverlay.js]]
+
 [[https://github.com/cga-harvard/geonode-client/blob/master/app/static/script/app/GeoExplorer/YouTubeFeedOverlay.js]]
 
 ## Motivation
