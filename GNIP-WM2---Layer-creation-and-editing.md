@@ -18,11 +18,13 @@ Many potential users may want to add data to a map but don't have (or know anyth
 
 ## Proposal
 
-### Create a new layer creation form (somewhat similar to layer upload form). Use modified version of MapStory layer creation code (for annotation) to create the layer based on the form parameters.
+* Create a new layer creation form (somewhat similar to layer upload form). Use modified version of MapStory layer creation code (for annotation) to create the layer based on the form parameters.
 
-### Use the existing FeatureManager and FeatureEditor tools in GXP to create/edit/delete layer features on the map
+* Use a predefined template for layer attributes (name, description, numeric_field_1, string_field_1, etc).  Or allow users to define their own attributes.
 
-### Add code to GeoExplorer to check user edit permissions for selected layers in the layer tree and enable/display the Create/Edit feature tools based on results.
+* Use the existing FeatureManager and FeatureEditor tools in GXP to create/edit/delete layer features on the map
 
-### Use a WFSTransactionListener in GeoServer to update layer boundaries whenever a feature is edited
+* Add code to GeoExplorer to check user edit permissions for selected layers in the layer tree and enable/display the Create/Edit feature tools based on results.
+
+* Use a WFSTransactionListener in GeoServer to update layer boundaries whenever a feature is edited
 
