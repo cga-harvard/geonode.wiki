@@ -1,7 +1,7 @@
 # GNIP WM4 - Add GeoRSS layers such as Picasa and Youtube feeds
 
 ## Overview
-Add functionality to display layers from GeoRSS feeds such as Picasa and Youtube as layers on a map.
+Add functionality to display GeoRSS feeds such as Picasa and Youtube as layers on a map.
 
 ## Proposed by
 Matt Bertrand
