@@ -3,28 +3,44 @@
 We need to compile a patched version of libecwj:
 
 wget http://meuk.technokrat.nl/libecwj2-3.3-2006-09-06.zip
+
 unzip libecwj2-3.3.2006-09-06.zip
+
 wget http://trac.osgeo.org/gdal/raw-attachment/ticket/3162/libecwj2-3.3-msvc90-fixes.patch
+
 patch -p0 < libecwj2-3.3-msvc90-fixes.patch
+
 wget http://osgeo-org.1560.x6.nabble.com/attachment/5001530/0/libecwj2-3.3-wcharfix.patch
+
 wget http://trac.osgeo.org/gdal/raw-attachment/ticket/3366/libecwj2-3.3-NCSPhysicalMemorySize-Linux.patch
 cd libecwj2-3.3/
+
 patch -p0 < ../libecwj2-3.3-NCSPhysicalMemorySize-Linux.patch
+
 patch -p1 < ../libecwj2-3.3-wcharfix.patch
 
 ./configure
+
 make 
+
 make install
+
 sudo gdal-ecw-build /usr/local
+
 sudo ldconfig
 
 # Compile GDAL with ECW support
 
 wget http://download.osgeo.org/gdal/gdal192.zip
+
 unzip gdal192.zip
+
 ./configure --with-ecw=/usr/local
+
 make
+
 make install
+
 
 # Install GeoServer GDAL Extension
 
