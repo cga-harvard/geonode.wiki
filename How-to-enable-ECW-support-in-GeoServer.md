@@ -35,12 +35,23 @@ wget http://download.osgeo.org/gdal/gdal192.zip
 
 unzip gdal192.zip
 
-./configure --with-ecw=/usr/local
+./configure --with-ecw=/usr/local --with-java=/usr/lib/jvm/java-7-oracle --with-python --with-static-proj4
 
 make
 
 make install
 
+# Compile GDAL Java bindings
+
+cd swig/java
+
+make
+
+sudo cp *.so /usr/local/lib/
+
+sudo cp *.al /usr/local/lib/
+
+sudo cp gdal.jar /usr/local/lib/
 
 # Install GeoServer GDAL Extension
 
