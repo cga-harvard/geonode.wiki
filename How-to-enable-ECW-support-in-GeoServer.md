@@ -31,6 +31,8 @@ sudo ldconfig
 
 # Compile GDAL with ECW support
 
+The commands below are for reference only, download the latest stable GDAL and compile with required drivers (including ECW above).
+
 wget http://download.osgeo.org/gdal/gdal192.zip
 
 unzip gdal192.zip
