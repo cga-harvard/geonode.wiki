@@ -2,7 +2,7 @@
 
 We need to compile a patched version of libecwj:
 
-wget http://meuk.technokrat.nl/libecwj2-3.3-2006-09-06.zip
+wget http://www.kyngchaos.com/files/macosxport/libecwj2-3.3-2006-09-06.zip
 
 unzip libecwj2-3.3.2006-09-06.zip
 
