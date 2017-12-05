@@ -43,6 +43,8 @@ make install
 
 # Compile GDAL Java bindings
 
+sudo apt-get install swig2.0
+
 cd swig/java
 
 make
