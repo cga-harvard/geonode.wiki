@@ -46,6 +46,8 @@ make install
 
 # Compile GDAL Java bindings
 
+SWIG 2.0 is necessary for the GDAL-JAVA bindings, ensure that this version is installed. You can obtain it from source here: https://sourceforge.net/projects/swig/files/swig/swig-2.0.12/
+
 sudo apt-get install swig2.0
 
 cd swig/java
