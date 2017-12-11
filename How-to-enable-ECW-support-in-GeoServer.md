@@ -56,7 +56,7 @@ make
 
 sudo cp *.so /usr/local/lib/
 
-sudo cp *.al /usr/local/lib/
+sudo cp *.la /usr/local/lib/
 
 sudo cp gdal.jar /usr/local/lib/
 
