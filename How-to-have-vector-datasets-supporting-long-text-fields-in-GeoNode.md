@@ -1,7 +1,7 @@
 When uploading a shapefile to GeoNode, text fields length in PostGIS will be the same length as it is in the shapefile, which can't exceed 255 characters.
 How is it possible to have vector datasets supporting long text fields in GeoNode?
 
-There is a number of different workflows.
+There are a number of different workflows.
 
 ## Create layers using the "Create Layer" tool
 
