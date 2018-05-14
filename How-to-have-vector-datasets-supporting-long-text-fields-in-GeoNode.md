@@ -30,7 +30,7 @@ For example using QGIS it is possible to create a layer using the spatialite for
 Here is a full sample workflow:
 
 * create a spatialite database in QGIS. Name the database "camp_test"
-* create a layer in spatialite format using QGIS. Name the layer "layer_test"
+* create a layer in spatialite format using QGIS. Name the layer "layer_test". Add the needed fields, including the ones which must support unlimited text characters
 * use QGIS to edit the layer and its text fields
 * import the spatialite layer in the PostgreSQL/PostGIS GeoNode database using _ogr2ogr_ (or QGIS itself). If using ogr2ogr:
 
