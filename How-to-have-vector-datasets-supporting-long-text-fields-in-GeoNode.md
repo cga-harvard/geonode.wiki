@@ -3,11 +3,11 @@ How is it possible to have vector datasets supporting long text fields in GeoNod
 
 There is a number of different workflows.
 
-# Create layers using the "Create Layer" tool
+## Create layers using the "Create Layer" tool
 
 All of the string fields created using this tool will have text which can contain any number of characters.
 
-# Alter fields after uploading a shapefile
+## Alter fields after uploading a shapefile
 
 When uploading a shapefile, text fields length in PostGIS will be the same length as it is in the shapefile, which can't exceed 255 characters.
 It is possible, by the GeoNode administrator, make any text fields of the uploaded shapefile to support a larger number of character.
@@ -21,7 +21,7 @@ ALTER COLUMN descriptio TYPE character varying;
 
 After this action users will be able to add any text in the "descriptio" field for the features of the vector layer.
 
-# Import an existing layer in PostgreSQL/PostGIS and register it for GeoNode with the updatelayers command
+## Import an existing layer in PostgreSQL/PostGIS and register it for GeoNode with the updatelayers command
 
 There are a number of formats that can be used in order to store text fields which contains more than the 255 characters that shapefile can.
 
