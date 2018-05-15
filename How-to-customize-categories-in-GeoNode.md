@@ -8,9 +8,11 @@ GeoNode comes with a predefined set of categories, which it is based on the base
 
 If for a given GeoNode instance it is not required to be consistent with standards, it is possible to alter the existing categories, or add new ones using the GeoNode Django administrative site. For each category it is possible to change the label, the description and the icon. This will be reflected in the GeoNode instance appearance, for example here is how it looks the metadata wizard after adding a "drone data" category
 
+![metadata category](https://i.imgur.com/JnhLQ9H.png)
+
 and here is how it looks the "search by category" widget in the layers list GeoNode page
 
-![filter by category](https://imgur.com/pHePdLG)
+![filter by category](https://imgur.com/pHePdLG.png)
 
 ## Using GeoNode keywords
 
