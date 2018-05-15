@@ -4,7 +4,7 @@ There are two possible approaches to implement and customize categories in GeoNo
 
 GeoNode comes with a predefined set of categories, which it is based on the base.TopicCategory model. By default there are 19 Metadata Topic Categories, which are based on metadata standards.
 
-![metadata categories](https://imgur.com/UmwBRGV)
+![metadata categories](https://imgur.com/Xf44co4)
 
 If for a given GeoNode instance it is not required to be consistent with standards, it is possible to alter the existing categories, or add new ones using the GeoNode Django administrative site. For each category it is possible to change the label, the description and the icon. This will be reflected in the GeoNode instance appearance, for example here is how it looks the metadata wizard after adding a "drone data" category
 
