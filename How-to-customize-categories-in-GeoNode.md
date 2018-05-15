@@ -22,8 +22,14 @@ and here is how it looks the "search by category" widget in the layers list GeoN
 
 A different approach is by using GeoNode keywords. The users can create keywords as they like, and they can associate a number of keywords to a given layer using the metadata editors.
 
+![user keywords](https://i.imgur.com/4M2VWfo.png)
+
 The GeoNode administrator can create a hierarchy of keywords using the GeoNode administrative interface. It is possible to add new keywords, and set the hierarchy to a number of levels.
 
+![admin keywords](https://i.imgur.com/sHXMpP6.png)
+
 This is how the "search by keyword" widget looks in the layers list GeoNode page
+
+![search by keywords](https://i.imgur.com/bTM5tmP.png)
 
 If it could be useful that keywords can be created only by administrators, we could extend GeoNode with a new boolean settings which can be used to set such a behavior
