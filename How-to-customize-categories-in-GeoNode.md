@@ -2,11 +2,11 @@ There are two possible approaches to implement and customize categories in GeoNo
 
 ## Using the existing TopicCategory model
 
-GeoNode comes with a predefined set of categories, which it is based on the base.TopicCategory model. By default there are 19 Metadata Topic Categories, which are based on metadata standards.
+GeoNode comes with a predefined set of categories, which is based on the base.TopicCategory model. By default there are 19 Metadata Topic Categories, which are based on metadata standards.
 
 ![metadata categories](https://i.imgur.com/Xf44co4.png)
 
-If for a given GeoNode instance it is not required to be consistent with standards, it is possible to alter the existing categories, or add new ones using the GeoNode Django administrative site. For each category it is possible to change the label, the description and the icon.
+If for a given GeoNode instance it is not required to be consistent with standards, it is possible to alter the existing categories, or add new ones using the GeoNode Django administrative tool. For each category it is possible to change the label, the description and the icon.
 
 ![admin category](https://i.imgur.com/TWrfNSI.png)
 
@@ -32,4 +32,4 @@ This is how the "search by keyword" widget looks in the layers list GeoNode page
 
 ![search by keywords](https://i.imgur.com/bTM5tmP.png)
 
-If it could be useful that keywords can be created only by administrators, we could extend GeoNode with a new boolean settings which can be used to set such a behavior
+If it could be useful for keywords to only be created only administrators, we could extend GeoNode with new boolean settings which can be used to set such a behavior.
