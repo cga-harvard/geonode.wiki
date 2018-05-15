@@ -10,6 +10,8 @@ If for a given GeoNode instance it is not required to be consistent with standar
 
 and here is how it looks the "search by category" widget in the layers list GeoNode page
 
+![filter by category](https://imgur.com/pHePdLG)
+
 ## Using GeoNode keywords
 
 A different approach is by using GeoNode keywords. The users can create keywords as they like, and they can associate a number of keywords to a given layer using the metadata editors.
