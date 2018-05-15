@@ -32,4 +32,4 @@ This is how the "search by keyword" widget looks in the layers list GeoNode page
 
 ![search by keywords](https://i.imgur.com/bTM5tmP.png)
 
-If it could be useful for keywords to only be created only administrators, we could extend GeoNode with new boolean settings which can be used to set such a behavior.
+If it could be useful for keywords to only be created by administrators, we could extend GeoNode with new boolean settings which can be used to set such a behavior.
